@@ -1,0 +1,8 @@
+{
+  "name": "crewx-by-pokora-nunca",
+  "version": "1.0.0",
+  "description": "CREWX Telegram Bot - by Pokora Nunca",
+  "main": "bot.js",
+  "scripts": {"start": "node bot.js"},
+  "dependencies": {"node-telegram-bot-api": "^0.66.0"}
+}
